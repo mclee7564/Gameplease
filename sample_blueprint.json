@@ -1,0 +1,48 @@
+{
+  "name": "demo_fleet",
+  "version": "1.0",
+  "global": {
+    "simulation_tick": 0,
+    "log": ["샘플 블루프린트"]
+  },
+  "fleet": [
+    {
+      "robot_id": "robot_1",
+      "name": "Alpha",
+      "placed": {
+        "head": "vision",
+        "body": "frame",
+        "arm_l": "arm",
+        "arm_r": "arm",
+        "leg_l": "motor",
+        "leg_r": "motor",
+        "battery": "battery",
+        "motor": "motor",
+        "sensor": "vision"
+      },
+      "power_budget": 40.0,
+      "energy_used": 0.0,
+      "tasks_remaining": 6,
+      "state": "idle"
+    },
+    {
+      "robot_id": "robot_2",
+      "name": "Beta",
+      "placed": {
+        "head": "vision",
+        "body": "frame",
+        "arm_l": "arm",
+        "arm_r": "gripper",
+        "leg_l": "motor",
+        "leg_r": "motor",
+        "battery": "battery",
+        "motor": "motor",
+        "sensor": "vision"
+      },
+      "power_budget": 25.0,
+      "energy_used": 0.0,
+      "tasks_remaining": 4,
+      "state": "idle"
+    }
+  ]
+}
